@@ -1,0 +1,1 @@
+Opened the chart page, read the page script, found that each point stores a PNG image of its exact revenue, displayed the 12 images larger, read the digits and wrote them to report.json as whole dollars.
